@@ -26,3 +26,6 @@ Build confidence with GitHub through practical exercises and meaningful contribu
 ## Collaboration Notes
 
 This project also explores how multiple contributors can work together using GitHub branches, pull requests, and code reviews.
+## GitHub Collaboration
+
+Learning how to create meaningful contributions through collaborative development.
