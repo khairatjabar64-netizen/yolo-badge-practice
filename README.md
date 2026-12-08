@@ -23,3 +23,6 @@ A hands-on GitHub learning project where I practise real-world Git and GitHub wo
 ## Goal
 
 Build confidence with GitHub through practical exercises and meaningful contributions.
+## Collaboration Notes
+
+This project also explores how multiple contributors can work together using GitHub branches, pull requests, and code reviews.
